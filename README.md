@@ -10,7 +10,7 @@ HORIZON propone una estación de inspección con visión artificial y sensores p
 
 | Integrante | Carrera | Función | Fotografía |
 | --- | --- | --- | --- |
-| Alarcon Camones, Renato Angelo | Ingeniería Industrial | Diseño | <img src="Recursos/Im%C3%A1genes/Renato.jpeg" alt="Alarcon Camones, Renato Angelo" width="140"/> |
+| Alarcon Camones, Renato Angelo | Ingeniería Industrial | Diseño | <img src="Recursos/Im%C3%A1genes/renato.jpeg" alt="Alarcon Camones, Renato Angelo" width="140"/> |
 | Barzola Anglas, Sebastian Omar | Ingeniería Informática | Investigación | <img src="Recursos/Im%C3%A1genes/barzola.jpeg" alt="Barzola Anglas, Sebastian Omar" width="140"/> |
 | Cortez Dominguez, Jherson David | Ingeniería Informática | Programación | <img src="Recursos/Im%C3%A1genes/Jherson.jpeg" alt="Cortez Dominguez, Jherson David" width="140"/> |
 | Machco Cueva, Rodolfo Aaron Giovanni | Ingeniería Industrial | Liderazgo | <img src="Recursos/Im%C3%A1genes/machco.jpeg" alt="Machco Cueva, Rodolfo Aaron Giovanni" width="140"/> |
