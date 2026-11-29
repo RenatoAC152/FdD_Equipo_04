@@ -15,10 +15,10 @@ Fundamentos de Diseño · Universidad Peruana Cayetano Heredia · Equipo 04
 ### Anexos técnicos
 
 1. **Tres bocetos derivados de la matriz morfológica corregida**<br>
-   *Pendiente de carga tras corrección.* [Carpeta de bocetos VFINAL](../../../Proyecto/M%C3%B3dulo%20Mec%C3%A1nico/VFINAL/Bocetos/README.md).
+   [Ver los tres bocetos y sus variantes con IA](Bocetos/README.md) · [Historial de versiones en el módulo mecánico](../../../Proyecto/M%C3%B3dulo%20Mec%C3%A1nico/VFINAL/Bocetos/README.md).
 
 2. **Diagrama de bloques de hardware con clasificación de actuadores**<br>
-   *Pendiente de carga.* [Módulo electrónico VFINAL](../../../Proyecto/M%C3%B3dulo%20Electr%C3%B3nico/VFINAL/README.md).
+   [Ver el diagrama de bloques de hardware](Diagrama_de_bloques/README.md) · [Abrir imagen](Diagrama_de_bloques/Diagrama_de_bloques_HORIZON.jpg) · [Módulo electrónico VFINAL](../../../Proyecto/M%C3%B3dulo%20Electr%C3%B3nico/VFINAL/README.md).
 
 3. **Diagrama esquemático de la electrónica en EasyEDA**<br>
    *Completado y cargado.* [Esquemático definitivo de HORIZON en PDF](Esquematico_EasyEDA/Esquematico_HORIZON_Grupo04.pdf) · [Descargar proyecto nativo de EasyEDA Pro (.epro2)](ProPrj_HORIZON_P3_EasyEDA_vf_2026-11-24.epro2?raw=true) · [Módulo electrónico VFINAL](../../../Proyecto/M%C3%B3dulo%20Electr%C3%B3nico/VFINAL/README.md). [Abrir el proyecto editable en EasyEDA Pro](https://u.easyeda.com/join?type=project&key=e0208a9e984bc1ea49f9c1666b53ec42&inviter=e6f5280bd6de4f429c69cd8dc0318dfa).
