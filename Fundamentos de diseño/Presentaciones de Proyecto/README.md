@@ -11,6 +11,4 @@ El Equipo 04 sustentó HORIZON de forma oral con apoyo del [póster del proyecto
 ## Documentos OPI
 
 - [Ficha de detalles de la invención](OPI_Ficha_de_detalles_HORIZON.pdf)
-- [Formulario de invención (copia pública)](OPI_Formulario_Invencion_HORIZON.pdf)
-
-En la copia pública del formulario se han reservado los DNI, domicilios, datos de contacto y firmas.
+- [Formulario de invención](OPI_Formulario_Invencion_HORIZON.pdf)
