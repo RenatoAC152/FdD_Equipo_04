@@ -22,6 +22,8 @@ Celular: página de la cámara           Neon PostgreSQL
 
 ## Archivos
 
+La página del encargado y su servidor se consultan en la [revisión publicada por Jherson](https://github.com/jhersoncortez-cmyk/Horizon/tree/0630fa3ba14e465696fc052a7b07a03cb3f83658). La web envía `A` y este firmware espera `X` para iniciar. La vista del historial forma parte de las capturas de prueba del informe.
+
 | Archivo | Va en | Descripción |
 |---|---|---|
 | [ARDUINO.ino](<ARDUINO.ino>) | Arduino UNO | Lee los sensores MQ-3 y MQ-135, mide el lote, muestra el resultado en el LCD y los LEDs, y envía los datos por USB. |
@@ -38,7 +40,7 @@ Celular: página de la cámara           Neon PostgreSQL
 | Pin | Componente |
 |---|---|
 | A0 | Sensor MQ-3 (etanol) |
-| A1 | Sensor MQ-135 (etileno) |
+| A1 | Sensor MQ-135 (señal analógica de gases) |
 | A4 / A5 | LCD 16×2 I²C (dirección 0x27; si no se ve nada, 0x3F) |
 | D2 | Pulsador (pull-up interno) |
 | D3 | Contacto magnético de la puerta (MC-38) |
@@ -61,7 +63,7 @@ Celular: página de la cámara           Neon PostgreSQL
 
 - **Umbrales:** salen de la calibración con fruta real (comandos F, M y D). Cada umbral queda a mitad de camino entre dos estados y se guarda en la EEPROM. Mientras no se calibre, se usan valores provisionales: plátano 15 y 40; pimiento 8 y 20.
 - **Regla del nivel:** si el MQ-3 ya empieza en **180 o más**, el plátano sale rojo. Este valor viene de una prueba del equipo con la puerta abierta.
-- **ppm aproximados:** el LCD muestra un valor en la escala del proyecto (plátano 0–50 ppm, pimiento 0–5 ppm). No son ppm medidos en laboratorio.
+- **ppm aproximados:** el LCD muestra un valor en la escala del proyecto (plátano 0–50 ppm, pimiento 0–5 ppm). Es una escala experimental sin calibración metrológica para etileno.
 
 ### Comandos (Monitor Serie a 9600 o página del encargado)
 

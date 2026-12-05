@@ -6,7 +6,7 @@ El módulo tiene **dos subsistemas independientes**, que no se comunican entre s
 
 | Subsistema | Código | Qué hace |
 |---|---|---|
-| Sensores de gas | [ARDUINO.ino](<Source%20code/ARDUINO.ino>) | El Arduino UNO mide etanol (MQ-3) y etileno (MQ-135) durante 50 s, decide el destino del lote según cuánto crecen las lecturas y lo muestra en el LCD y los LEDs. |
+| Sensores de gas | [ARDUINO.ino](<Source%20code/ARDUINO.ino>) | El Arduino UNO lee MQ-3 y MQ-135 durante un ciclo de 50 s, estima el destino del lote con el crecimiento de las señales y lo muestra en el LCD y los LED. |
 | Imágenes | [ESP32-CAM.ino](<Source%20code/ESP32-CAM.ino>) | La ESP32-CAM toma la foto con flash, la compara con las fotos de referencia de la base de datos Neon y la borra. |
 
 ## Contenido
@@ -16,6 +16,13 @@ El módulo tiene **dos subsistemas independientes**, que no se comunican entre s
   - [ESP32-CAM.ino](<Source%20code/ESP32-CAM.ino>): firmware de la ESP32-CAM (foto con flash, firma de color y textura, comparación en Neon y página web).
   - [Horizon-page.html](<Source%20code/Horizon-page.html>): vista previa de la página de la cámara, con datos de ejemplo.
   - [DB-HORIZON.png](<Source%20code/DB-HORIZON.png>): proyecto "Horizon" en Neon (PostgreSQL).
+
+## Código de Jherson y vistas del informe
+
+- [Repositorio de Jherson Cortez, revisión 0630fa3](https://github.com/jhersoncortez-cmyk/Horizon/tree/0630fa3ba14e465696fc052a7b07a03cb3f83658): aplicación en Flask para la laptop, interfaz web y recursos de referencias de Neon.
+- [Sección 11 del informe técnico](../../Fundamentos%20de%20dise%C3%B1o/Entregables/Entregable%204/Informe_Tecnico_Entregable_4_HORIZON.pdf#page=71): pantallas del equipo, del encargado y de la cámara, con capturas de prueba identificadas.
+- La revisión enlazada de la web envía `A` para iniciar el ciclo. El firmware `ARDUINO.ino` recibe `X`. El servidor publicado no escribe `registros.csv`. Estos puntos delimitan la compatibilidad de las versiones publicadas.
+- El MQ-135 aporta una señal analógica sensible a varios gases. La escala «ppm» de la interfaz corresponde a un índice experimental del proyecto.
 
 ## Entornos de usuario
 
